@@ -1,0 +1,15 @@
+name: weather_app
+description: A simple weather app
+version: 1.0.0
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.1.0
+  geolocator: ^10.1.0
+
+flutter:
+  uses-material-design: true
